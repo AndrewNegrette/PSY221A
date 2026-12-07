@@ -14,6 +14,8 @@ H2: Overall romantic love will positively correlate with relationship duration.
 ## 1. Load the processed data
 
 ```{r load}
+
+###JK: Good work! Nothing to revise :) ###
 # Open the project's .Rproj file before running chunks.
 
 
